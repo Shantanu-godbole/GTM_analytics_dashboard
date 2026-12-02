@@ -15,7 +15,7 @@ One model means one definition of win rate, one definition of CAC, and the same 
 
 A note on the data: it's simulated, because I can't use company data. The problem is real, and the design is what I'd bring to a real team.
 
-Code, SQL and dashboard: [GitHub link]
+Code, SQL and dashboard
 
 If you work in RevOps or sales ops: what does your team's reporting look like today? One dashboard, or a pile of sheets?
 
